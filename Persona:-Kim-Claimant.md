@@ -12,9 +12,8 @@ _Kim remembers her PFML experience as a stressful time. Alongside planning for t
 ## Behaviors
 
 - Searches her state website for information about PFML. Reads it multiple times. 
-- Discusses PFML with her peers
-- Talks to friends, family, and colleagues about PFML — especially those who have claimed the benefit in the past.
-- Talks to HR about PFML (and gets what is clearly a rehearsed answer). Consults HR about "the gap" between benefits.
+- Discusses PFML with her peers. Talks to friends, family, and colleagues about PFML — especially those who have claimed benefits in the past.
+- Talks to HR about PFML (and receives what is clearly a rehearsed answer). Consults HR about "the gap" between benefits.
 - Goes to the copy center near her house to print out copies of paper forms.
 - Keeps a paper trail of her claim forms, related medical records, etc. 
 - Creates notes about PFML, including a timeline/chart to help herself figure out when one part of her claim/benefits end and the next part might begin.
