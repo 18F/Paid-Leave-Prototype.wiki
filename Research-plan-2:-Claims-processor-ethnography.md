@@ -8,7 +8,7 @@ Trip to Rhode Island’s Department of Labor and Training on January 18th-19th, 
 None
 
 ## Research methods
-[Contextual inquiry]() and [stakeholder interviews]() based on the attached prompts. 
+[Contextual inquiry](https://methods.18f.gov/discover/contextual-inquiry/) and [stakeholder interviews](https://methods.18f.gov/discover/stakeholder-and-user-interviews/) based on the attached prompts. 
 
 ## Research lead
 Andrew Maier
