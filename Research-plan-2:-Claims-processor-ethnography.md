@@ -1,5 +1,3 @@
-# DOL Paid Leave: Claims-processor Research
-
 ## Objectives
 To learn more about the thoughts, experiences, and expectations of those who process the benefits-claims submitted by claimants. To learn more about the existing software helping claims-processors process claims.
 
