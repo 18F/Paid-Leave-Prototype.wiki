@@ -1,5 +1,3 @@
-# DOL Paid Leave: Claimant Research
-
 ## Objectives
 Learn more about the thoughts, experiences, and expectations of PFML “claimants;” that is, people claiming benefits under their state’s PFML program.
 
